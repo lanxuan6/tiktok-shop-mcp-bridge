@@ -1,0 +1,10 @@
+{
+  "client_id": "https://lanxuan6.github.io/tiktok-shop-mcp-bridge/client-gh.json",
+  "client_name": "WorkBuddy TikTok Shop Bridge",
+  "client_uri": "https://lanxuan6.github.io/tiktok-shop-mcp-bridge/",
+  "redirect_uris": ["https://lanxuan6.github.io/tiktok-shop-mcp-bridge/callback.html"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "all:read"
+}

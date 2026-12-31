@@ -1,7 +1,7 @@
 {
   "client_id": "https://lanxuan6.github.io/tiktok-shop-mcp-bridge/client.json",
   "client_name": "WorkBuddy TikTok Shop Bridge",
-  "client_uri": "https://github.com/lanxuan6/tiktok-shop-mcp-bridge",
+  "client_uri": "https://lanxuan6.github.io/tiktok-shop-mcp-bridge/",
   "redirect_uris": [
     "http://127.0.0.1:17321/callback"
   ],
